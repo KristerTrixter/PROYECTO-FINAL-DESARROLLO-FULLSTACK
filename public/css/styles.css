@@ -221,13 +221,9 @@ button {
 }
 
 /* Responsivo */
-@media (max-width: 600px) {
-    .navbar {
-        flex-direction: column;
-        gap: 10px;
-        text-align: center;
-    }
-    .grid-form {
-        grid-template-columns: 1fr;
-    }
+@media (max-width: 768px) {
+  .nav-enlaces {
+    width: 100%;
+    justify-content: center;
+  }
 }
